@@ -1,0 +1,22 @@
+# Secrets: never commit these
+.env
+
+# Python environments and caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local databases (price history lives here)
+*.db
+
+# Dev-only files: raw spike pages, the 10-minute scrape cache, the credit log
+spike_output/
+.cache/
+credit_log.csv
+.debug/
+competitor_lists/
+*.db-*
+monitor.log*
+.monitor.lock

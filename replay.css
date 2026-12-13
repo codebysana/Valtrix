@@ -1,0 +1,61 @@
+header[data-testid="stHeader"] {display:none}
+.stMainBlockContainer {max-width:1280px;padding:24px 4% 60px}
+[data-testid="stVerticalBlock"] {gap:15px}
+.stButton button {border-radius:9px;font-weight:600;min-height:42px}
+.brand,.metrics,.section,.advice,.sheet,.sub,.budget,.alert,.product {font-family:"Segoe UI",Arial,sans-serif}
+.brand {display:flex;align-items:center;gap:11px;font-size:22px;font-weight:700;letter-spacing:-.7px}
+.brand span {display:grid;place-items:center;background:#08775a;border-radius:11px;width:39px;height:39px}
+.divider {border-top:1px solid #dce5df;margin:0 0 6px}
+.sub,.budget {font-size:13px;color:#536b64;line-height:24px}
+.budget {text-align:right}
+.badge {display:inline-block;color:#825009;background:#ffebc4;font-size:11px;font-weight:700;letter-spacing:1px;padding:0 9px;border-radius:6px;margin-right:7px}
+.live {color:#08684c;background:#d3f3e4}
+h1.product {font-size:30px;line-height:1.25;font-weight:700;letter-spacing:-1px;padding:0}
+.metrics {display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:4px 0}
+.metrics>div,.sheet,.alert,[data-testid="stVerticalBlockBorderWrapper"] {background:white;border:1px solid #dce5df;border-radius:15px}
+.metrics>div {padding:17px 21px}
+.metrics label {color:#516860;font-weight:500;font-size:14px}
+.metrics b {display:block;font-size:29px;letter-spacing:-1px;line-height:1.5}
+.metrics small,.section small {font-size:12px;color:#657a73}
+.metrics>div:nth-child(2) small {color:#08775a;font-weight:600}
+.section {font-size:18px;font-weight:650;letter-spacing:-.4px;margin:4px 0}
+.section small {margin-left:6px;letter-spacing:0}
+.advice {border-radius:16px;padding:25px;background:radial-gradient(ellipse at 110% -20%,#187658,transparent 60%),#103f34;color:#f6fff9;min-height:366px}
+.eyebrow {font-size:12px;font-weight:650;letter-spacing:1.3px;color:#b3eed3}
+.target {font-size:40px;letter-spacing:-1.6px;font-weight:650;margin:15px 0 3px}
+.pill {font-size:12px;display:inline-block;color:#144535;background:#c5f1d5;padding:4px 11px;border-radius:18px;font-weight:650}
+.advice p {font-size:14px;line-height:1.6;color:#d1e9df;margin:18px 0 22px}
+.facts {display:grid;grid-template-columns:1fr 1fr;font-size:12px;color:#c0d9cf;border-top:1px solid #ffffff33;padding-top:16px}
+.facts b {display:block;color:white;font-size:18px;margin-top:4px}
+.sheet {overflow:auto}
+.sheet table {border-collapse:collapse;width:100%;white-space:nowrap;font-size:14px}
+.sheet th,.sheet td {text-align:left;padding:14px 18px;border:0;border-bottom:1px solid #e7ece9}
+.sheet tr:last-child td {border-bottom:0}
+.sheet th {font-weight:600;font-size:12px;color:#63776f;background:#edf2ef}
+.sheet i {display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:9px}
+.sheet a {color:#09694e;text-decoration:none}
+.alert {padding:16px 20px;font-size:13px;color:#526860;overflow-wrap:anywhere}
+.alert p {font-size:14px;color:#253e37;margin:8px 0 0}
+@media(max-width:760px){.metrics{grid-template-columns:repeat(2,1fr);gap:9px}.metrics>div{padding:12px}.metrics b{font-size:23px}.budget{text-align:left}.advice{min-height:auto}}
+.brand span {color:white;font-size:29px;line-height:1;font-weight:600}
+[data-testid="stVerticalBlockBorderWrapper"]:has(.section),[data-testid="stVerticalBlock"]:has(> [data-testid="stElementContainer"] [data-testid="stVegaLiteChart"]) {background:#fff;border-radius:15px}
+@media(min-width:641px) and (max-width:940px){
+  .stMainBlockContainer{padding:16px 3% 42px}
+  .stButton button {padding:5px 8px}
+  .stButton button p {font-size:13px}
+  .stButton button [data-testid="stIconMaterial"] {display:none}
+  h1.product {font-size:23px}
+  .advice {padding:17px}
+  .advice p {font-size:13px;line-height:1.45;margin:10px 0 14px}
+  .target {font-size:30px;margin-top:8px}
+  .eyebrow {font-size:10px;letter-spacing:.6px}
+  .facts {gap:8px}
+  .facts b {font-size:14px}
+  .budget,.sub {font-size:12px}
+  .sheet th,.sheet td {font-size:12px;padding:12px 9px}
+  .metrics {grid-template-columns:repeat(4,1fr);gap:8px}
+  .metrics>div {padding:12px}
+  .metrics label {font-size:12px}
+  .metrics small {font-size:11px}
+  .metrics b {font-size:22px}
+}
