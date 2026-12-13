@@ -10,11 +10,7 @@ import db
 import pricing
 from dashboard_forms import add_product, edit_product, run_check, search_panel
 
-key = os.getenv("OLOSTEP_API_KEY", "").strip()
-st.write("Olostep API key configured:", bool(key))
-
 ROOT = Path(__file__).parent
-
 
 def channels():
     """Only pass field names and switches to the browser, never credentials."""
