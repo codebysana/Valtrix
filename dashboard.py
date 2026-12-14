@@ -12,7 +12,6 @@ from dashboard_forms import add_product, edit_product, run_check, search_panel
 
 ROOT = Path(__file__).parent
 
-
 def channels():
     """Only pass field names and switches to the browser, never credentials."""
     import notifier
