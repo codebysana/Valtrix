@@ -1,6 +1,4 @@
-# Valtrix
-
-**Your market, one clear view.**
+# Valtrix - **Your market, one clear view.**
 
 Track competitor prices. Understand market movements. Protect your profit.
 
